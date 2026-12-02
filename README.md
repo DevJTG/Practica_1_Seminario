@@ -3,10 +3,6 @@
 A personal expense tracker with monthly budgets per category, built with **Clean Architecture** in TypeScript.
 It lets you define monthly budgets, register expenses, list them and get a monthly summary with budget alerts.
 
-**Author:** <Your Full Name> (ID: <your ID number>)
-**Course:** <Course name> - <University / Career>
-**Lecturer:** <Lecturer name>
-
 ## Tools and versions
 
 | Tool               | Version                               |
