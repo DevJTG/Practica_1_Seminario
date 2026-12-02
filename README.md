@@ -25,7 +25,7 @@ Node.js 22 or newer is required (the start script uses `--env-file`).
 ## Installation
 
 ```bash
-git clone <your repository URL>
+git clone <https://github.com/DevJTG/Practica_1_Seminario.git>
 cd expense-tracker
 npm install
 cp .env.example .env
@@ -37,12 +37,12 @@ On Windows PowerShell use `copy .env.example .env`.
 
 The app reads these variables from the `.env` file:
 
-| Variable      | Values              | Default              | Description                                          |
-| ------------- | ------------------- | -------------------- | ---------------------------------------------------- |
-| `AUTHOR_NAME` | any text            | `TU NOMBRE COMPLETO` | Name shown in the output header                      |
-| `REPOSITORY`  | `sqlite` / `memory` | `sqlite`             | Persistent SQLite repository or in-memory repository |
-| `FORMAT`      | `text` / `json`     | `text`               | Output format of the presenter                       |
-| `DB_FILE`     | file path           | `data/expenses.db`   | SQLite database file                                 |
+| Variable      | Values              | Default                 | Description                                          |
+| ------------- | ------------------- | ----------------------- | ---------------------------------------------------- |
+| `AUTHOR_NAME` | any text            | `Jefferson Tito Gumiel` | Name shown in the output header                      |
+| `REPOSITORY`  | `sqlite` / `memory` | `sqlite`                | Persistent SQLite repository or in-memory repository |
+| `FORMAT`      | `text` / `json`     | `text`                  | Output format of the presenter                       |
+| `DB_FILE`     | file path           | `data/expenses.db`      | SQLite database file                                 |
 
 ## Usage
 
@@ -124,14 +124,3 @@ flowchart TB
     end
   end
 ```
-
-## Continuous integration
-
-GitHub Actions (`.github/workflows/ci.yml`) runs on every push: format check, lint, dependency check and tests.
-
-## Sources
-
-- Robert C. Martin, _Clean Architecture_ (book) and "The Clean Architecture" (blog.cleancoder.com).
-- Documentation of Node.js, TypeScript, Vitest, ESLint, Prettier.
-- dependency-cruiser: https://github.com/sverweij/dependency-cruiser
-- better-sqlite3: https://github.com/WiseLibs/better-sqlite3
