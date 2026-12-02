@@ -1,0 +1,28 @@
+{
+  "name": "control-de-gastos",
+  "version": "1.0.0",
+  "description": "Personal expense tracker with Clean Architecture",
+  "type": "module",
+  "scripts": {
+    "start": "tsx --disable-warning=ExperimentalWarning --env-file=.env src/infrastructure/main.ts",
+    "test": "vitest run",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "deps:check": "depcruise src --config .dependency-cruiser.cjs"
+  },
+  "keywords": [],
+  "author": "Jefferson Tito Gumiel",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.11",
+    "dependency-cruiser": "^18.9.0",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}
